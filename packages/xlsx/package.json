@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@openimport/core": "workspace:^",
-    "fflate": "^0.8.3"
+    "fflate": "^0.8.4"
   },
   "dependencies": {
     "read-excel-file": "^9.3.12"
